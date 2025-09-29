@@ -60,3 +60,4 @@ cat < name.txt
 echo ABDUL
 touch script.sh
 chmod +x script.sh
+./script.sh
