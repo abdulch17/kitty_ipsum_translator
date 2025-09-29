@@ -48,3 +48,4 @@ echo hello bash > stdout.txt
 read NAME
 echo $NAMW
 echo $NAME
+echo $NAME > stdout.txt
