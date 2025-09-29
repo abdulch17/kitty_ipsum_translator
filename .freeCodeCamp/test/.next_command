@@ -54,3 +54,4 @@ read NAME < name.txt
 echo $NAME
 echo ABDUL
 echo $NAME
+cat
