@@ -63,3 +63,4 @@ chmod +x script.sh
 ./script.sh
 echo abz
 echo abz
+echo abz
