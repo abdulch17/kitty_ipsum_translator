@@ -64,3 +64,4 @@ chmod +x script.sh
 echo abz
 echo abz
 echo abz
+./script.sh < name.txt
