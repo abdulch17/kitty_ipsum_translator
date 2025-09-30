@@ -118,3 +118,5 @@ grep -n 'meow[a-z]*' kitty_ipsum_1.txt
 __vsc_prompt_cmd_original
 man grep
 cat name.txt
+sed 's/e/2/' name.txt
+sed 's/r/2/' name.txt
