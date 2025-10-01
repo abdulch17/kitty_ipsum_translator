@@ -149,3 +149,5 @@ grep -o 'cat[a-z]*' kitty_ipsum_1.txt
 grep -o 'cat[a-z]*' kitty_impsum.txt >> kitty_info.txt
 grep -o 'cat[a-z]*' kitty_impsum1.txt >> kitty_info.txt
 grep -o 'cat[a-z]*' kitty_ipsum_1.txt
+echo -e "\nLines that they appear on:" >> kitty_ipsum_1.txt
+echo -e "\nLines that they appear on:" >> kitty_info.txt
