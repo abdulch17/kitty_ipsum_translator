@@ -146,3 +146,6 @@ grep --color 'cat[a-z]*' kitty_ipsum_1.txt
 grep --color -n 'cat[a-z]*' kitty_ipsum_1.txt
 grep -o 'cat[a-z]*' kitty_ipsum_1.txt
 grep -o 'cat[a-z]*' kitty_ipsum_1.txt
+grep -o 'cat[a-z]*' kitty_impsum.txt >> kitty_info.txt
+grep -o 'cat[a-z]*' kitty_impsum1.txt >> kitty_info.txt
+grep -o 'cat[a-z]*' kitty_ipsum_1.txt
