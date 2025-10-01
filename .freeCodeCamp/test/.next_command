@@ -161,3 +161,6 @@ echo -e "\n\n~~ kitty_ipsum_2.txt info ~~" >> kitty_info.txt
 echo -e "\nNumber of lines:" >> kitty_info.txt
 cat kitty_ipsum_2.txt
 echo -e "\nNumber of words:" >> kitty_info.txt
+man wc
+wc -w < kitty_ipsum_2.txt
+wc -w < kitty_ipsum_2.txt >> kitty_info.txt
